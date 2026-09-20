@@ -1,35 +1,35 @@
 # Tidur.in
 
-## 1. Tajuk Projek & Ringkasan
+## 1. Judul Proyek & Ringkasan
 **Tidur.in (Rekomendasi Jam Tidur Ideal)**
-Tidur.in merupakan sebuah aplikasi prototaip berasaskan Python yang sangat ringkas. Aplikasi ini mengesyorkan waktu tidur yang ideal untuk individu dengan mengambil kira waktu pesakit bangun serta tempoh aktiviti harian mereka menggunakan model analisis pembelajaran mesin.
+Tidur.in merupakan sebuah aplikasi prototipe berbasis Python yang sangat sederhana. Aplikasi ini merekomendasikan waktu tidur yang ideal untuk individu dengan memperhitungkan waktu bangun serta durasi aktivitas harian mereka menggunakan model analisis *machine learning*.
 
 ## 2. Teknologi yang Digunakan (Tech Stack)
 - **Frontend**: Streamlit (Framework UI Python)
-- **Backend / Sains Data**: Python 3
-- **Model Ramalan (AI)**: Scikit-Learn (Algoritma Regresi Linear / Linear Regression), Pandas
+- **Backend / Data Science**: Python 3
+- **Model Prediksi (AI)**: Scikit-Learn (Algoritma Linear Regression), Pandas
 
-## 3. Ciri-Ciri Utama & Logik Perniagaan
-- **Ramalan Masa Berasaskan Model (Predictive Modeling)**: Menganalisis parameter "jam bangun" dan "durasi aktiviti harian" lalu meramal waktu (jam tidur) terbaik berpandukan set latihan menggunakan regresi linear.
-- **Konversi Format Waktu Automatik**: Aplikasi melakukan perhitungan nilai perpuluhan jam dan mengubahnya menjadi format `Jam:Minit` (HH:MM).
-- **Semakan Data Paparan**: Membolehkan pengguna melihat data latihan awalan di dalam antara muka untuk tujuan ketelusan maklumat.
+## 3. Fitur Utama & Logika Bisnis
+- **Prediksi Waktu Berbasis Model (Predictive Modeling)**: Menganalisis parameter "jam bangun" dan "durasi aktivitas harian", kemudian memprediksi waktu (jam tidur) terbaik berdasarkan *dataset* pelatihan menggunakan *linear regression*.
+- **Konversi Format Waktu Otomatis**: Aplikasi melakukan perhitungan nilai desimal jam dan mengubahnya menjadi format `Jam:Menit` (HH:MM).
+- **Pratinjau Data**: Memungkinkan pengguna melihat data pelatihan awal di dalam antarmuka untuk tujuan transparansi informasi.
 
-## 4. Struktur Direktori Projek
-- `app.py`: Merangkumi keseluruhan aplikasi, termasuk pengisytiharan data ringkas, latihan model (fit), serta antaramuka interaktif Streamlit di dalam satu fail.
+## 4. Struktur Direktori Proyek
+- `app.py`: Mencakup keseluruhan aplikasi, termasuk deklarasi data sederhana, pelatihan model (*fit*), serta antarmuka interaktif Streamlit di dalam satu file.
 
-## 5. Panduan Pemasangan & Cara Menjalankan Projek
-Bagi melarikan simulasi ini pada komputer:
+## 5. Panduan Instalasi & Cara Menjalankan Proyek
+Untuk menjalankan simulasi ini di komputer:
 
-1. **Pemasangan Pustaka Keperluan**:
-   Buka terminal anda dan muat turun modul Python yang digunakan:
+1. **Instalasi Pustaka (Dependencies)**:
+   Buka terminal Anda dan unduh modul Python yang dibutuhkan:
    ```bash
    pip install streamlit pandas scikit-learn
    ```
 2. **Jalankan Program Web Streamlit**:
-   Lancarkan arahan ini pada lokasi di mana `app.py` ditempatkan:
+   Jalankan perintah ini pada lokasi di mana file `app.py` berada:
    ```bash
    streamlit run app.py
    ```
 
-## 6. Endpoint API / Skema Pangkalan Data
-- Aplikasi tidak menggunakan pangkalan data teras atau API awam; data diselitkan secara pemprograman terus (*hardcoded data frame*) sebagai konsep pengujian model regresi di dalam struktur fail `app.py`.
+## 6. Endpoint API / Skema Database
+- Aplikasi tidak menggunakan database inti atau API publik; data dimasukkan secara terprogram langsung (*hardcoded dataframe*) sebagai konsep pengujian model regresi di dalam struktur file `app.py`.
